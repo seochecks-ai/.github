@@ -1,3 +1,3 @@
 # .github
 
-Org-level profile and community health files for seochecks.ai.
+Org-level profile and community health files for berelevant.ai.
